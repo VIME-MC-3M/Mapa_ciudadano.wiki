@@ -1,12 +1,12 @@
 # Mapa Ciudadano — Wiki del Proyecto
 
-## Descripción
+# Descripción
 
 Mapa Ciudadano es una plataforma de inteligencia territorial para visualizar, estimar y analizar información ambiental y territorial, para residuos, población, materialidad y oportunidades de valorización.
 
 Su objetivo es apoyar la toma de decisiones de municipios, empresas y actores del ecosistema de sostenibilidad mediante datos, indicadores y visualizaciones territoriales.
 
-## Estado actual
+# Estado actual
 
 **Fase:** MVP en validación temprana.
 
