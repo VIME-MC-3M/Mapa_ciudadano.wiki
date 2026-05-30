@@ -1,59 +1,74 @@
-# Wiki — Mapa Ciudadano de Inteligencia Territorial
+# Mapa Ciudadano — Wiki del Proyecto
 
-## Descripción general
+## Descripción
 
-El Mapa Ciudadano es una plataforma de inteligencia territorial orientada a visualizar, estimar y analizar información ambiental, urbana y operacional para apoyar la toma de decisiones de municipios, empresas y actores del ecosistema de sostenibilidad.
+El Mapa Ciudadano es una plataforma de inteligencia territorial para visualizar, estimar y analizar información ambiental y territorial, comenzando por residuos, población, materialidad y oportunidades de valorización.
 
-La versión inicial se enfoca en residuos, materialidad, población, generación territorial, oportunidades de valorización y validación municipal. La arquitectura del producto puede escalar posteriormente hacia emisiones, agua, energía, rutas, fiscalización y simulación de escenarios.
-
-## Objetivo del producto
-
-Construir una herramienta que permita transformar datos territoriales dispersos en información útil para diagnóstico, planificación, gestión ambiental, economía circular y toma de decisiones público-privadas.
+Su objetivo es apoyar la toma de decisiones de municipios, empresas y actores del ecosistema de sostenibilidad mediante datos, indicadores y visualizaciones territoriales.
 
 ## Estado actual
 
-Fase: MVP en validación temprana.
+**Fase:** MVP en validación temprana.
 
-Líneas activas:
+**Focos activos:**
 
-* Validación municipal
-* Corrección metodológica por manzana/bloque
-* Estimación de generación de residuos
-* Clasificación territorial
-* Simulador de población y residuos
-* Documentación de indicadores
-* Exploración de escalamiento público y privado
+* Validación municipal.
+* Estimación de residuos por manzana/bloque.
+* Revisión de clusters territoriales.
+* Análisis de materialidad.
+* Diseño de simulador población-residuos.
+* Documentación metodológica.
 
 ## Usuarios principales
 
-* Municipios
-* Direcciones o subdirecciones de medioambiente
-* Empresas generadoras de residuos
-* Valorizadores
-* Sistemas de gestión REP
-* Fundaciones y organizaciones territoriales
-* Equipos de investigación aplicada
+* Municipalidades.
+* Direcciones de medioambiente.
+* Empresas generadoras de residuos.
+* Valorizadores.
+* Fundaciones y actores territoriales.
+* Sistemas de gestión REP.
+* Equipos de investigación aplicada.
 
 ## Índice de la Wiki
 
-1. Visión general del mapa ciudadano
-2. Problema que resuelve
-3. Usuarios y stakeholders
-4. Alcance del MVP
-5. Casos de uso
-6. Datos utilizados
-7. Metodología de cálculo
-8. Indicadores del mapa
-9. Arquitectura de la plataforma
-10. Módulos del producto
-11. Validación municipal
-12. Validación privada
-13. Roadmap
-14. Decisiones metodológicas
-15. Minutas de reuniones
-16. Riesgos, supuestos y pendientes
-17. Glosario
+1. [[Visión general del mapa ciudadano]]
+2. [[Problema y oportunidad]]
+3. [[Usuarios y stakeholders]]
+4. [[Alcance del MVP]]
+5. [[Datos utilizados]]
+6. [[Metodología de cálculo]]
+7. [[Indicadores del mapa]]
+8. [[Módulos del producto]]
+9. [[Validación municipal]]
+10. [[Roadmap]]
+11. [[Decisiones metodológicas]]
+12. [[Minutas de reuniones]]
+13. [[Riesgos y pendientes]]
+14. [[Glosario]]
+
+## Páginas prioritarias
+
+Crear primero:
+
+1. [[Metodología de cálculo]]
+2. [[Indicadores del mapa]]
+3. [[Validación municipal]]
+4. [[Módulos del producto]]
+5. [[Roadmap]]
 
 ## Regla de documentación
 
-Toda decisión metodológica, cambio de cálculo, validación externa o ajuste relevante del producto debe quedar documentado en esta Wiki o en los documentos del repositorio.
+Toda decisión relevante debe quedar registrada.
+
+* Las tareas van en Issues.
+* Las reuniones van en Minutas.
+* Las fórmulas van en Metodología.
+* Los indicadores van en Indicadores.
+* Los cambios de alcance van en Roadmap.
+* Los hallazgos externos van en Validación municipal o privada.
+
+## Principio rector
+
+El Mapa Ciudadano debe avanzar como producto tecnológico, herramienta de gestión territorial y base de investigación aplicada.
+
+Cada avance debe ser trazable, útil para un usuario real y escalable hacia una solución pública, privada o público-privada.
