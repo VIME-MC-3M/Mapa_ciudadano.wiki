@@ -23,8 +23,6 @@ Su objetivo es apoyar la toma de decisiones de municipios, empresas y actores de
 
 * Municipalidades.
 * Direcciones de medioambiente.
-* Empresas productoras de residuos.
-* Valorizadores.
 * Fundaciones y actores territoriales.
 * Sistemas de gestión REP.
 * Equipos de investigación aplicada.
@@ -36,7 +34,7 @@ Su objetivo es apoyar la toma de decisiones de municipios, empresas y actores de
 3. [[Alcance del MVP]]
 4. [[Usuarios y stakeholders]]
 5. [[Módulos del producto]]
-6. [[Datos utilizados]]
+6. [[[Datos utilizados]]]
 7. [[Metodología de cálculo]]
 8. [[Indicadores del mapa]]
 9. [[Glosario]]
