@@ -19,7 +19,7 @@ Su objetivo es apoyar la toma de decisiones de municipios, empresas y actores de
 * Diseño de simulador población-residuos.
 * Documentación metodológica.
 
-## Usuarios principales
+# Usuarios principales
 
 * Municipalidades.
 * Direcciones de medioambiente.
@@ -27,7 +27,7 @@ Su objetivo es apoyar la toma de decisiones de municipios, empresas y actores de
 * Sistemas de gestión REP.
 * Equipos de investigación aplicada.
 
-## Índice de la Wiki
+# Índice de la Wiki
 
 1. [[Visión general del mapa ciudadano]]
    - [[Propósito del mapa]]
